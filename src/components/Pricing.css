@@ -1,0 +1,115 @@
+/* Pricing Section Styles - Neobrutalism */
+
+.pricing-section {
+  background-color: var(--bg-soft);
+  border-bottom: var(--border-thick);
+}
+
+.pricing-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  flex: 1 1 350px;
+  max-width: 440px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background-color: var(--white);
+}
+
+.pricing-card.featured {
+  border-color: var(--primary);
+  background-color: #FAF6FF;
+  box-shadow: 8px 8px 0px var(--primary);
+}
+
+.pricing-card.featured:hover {
+  box-shadow: 11px 11px 0px var(--primary);
+}
+
+.featured-badge {
+  position: absolute;
+  top: -16px;
+  right: 24px;
+  background-color: var(--accent);
+  color: var(--black);
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 6px 14px;
+  border: var(--border-thin);
+  box-shadow: 2px 2px 0px var(--black);
+}
+
+.plan-header h3 {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--black);
+  margin-bottom: 8px;
+}
+
+.plan-target {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.plan-price-box {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.plan-price {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--primary);
+}
+
+.featured .plan-price {
+  color: var(--primary-dark);
+}
+
+.plan-period {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+.plan-divider {
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.1);
+  margin: 20px 0;
+}
+
+.plan-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.plan-features li {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.plan-note {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+.plan-btn {
+  width: 100%;
+}

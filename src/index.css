@@ -1,0 +1,216 @@
+/* Kriya Jastip - Design System (Neobrutalism & Electric Energy) */
+
+:root {
+  --primary: #6C5CE7;          /* Electric Purple */
+  --primary-light: #A29BFE;    /* Soft Lilac */
+  --primary-dark: #5849C4;     /* Deep Royal Purple */
+  --accent: #FDCB6E;           /* Neon Warm Gold */
+  --accent-light: #FFEAA7;     /* Pastel Gold */
+  --accent-neon: #00F5D4;      /* Cyber Neon Mint */
+  
+  --bg-soft: #F9F8FD;          /* Soft Lilac-White */
+  --bg-white: #FFFFFF;
+  --text-dark: #1A1A1D;        /* Dark Ink */
+  --text-muted: #5F5E6B;       /* Slate Grey */
+  --white: #FFFFFF;
+  --black: #1A1A1D;
+  
+  /* Neobrutalist borders & shadows */
+  --border-width: 3px;
+  --border-thick: 3px solid #1A1A1D;
+  --border-thin: 1.5px solid #1A1A1D;
+  --shadow-flat: 6px 6px 0px #1A1A1D;
+  --shadow-flat-hover: 9px 9px 0px #1A1A1D;
+  
+  /* Typography */
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  
+  /* Corners (Snappy, less round for neobrutalist) */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Reset and Globals */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-soft);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Presets */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-dark);
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+p {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-fast);
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 100px 0;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 70px 0;
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+.highlight-purple {
+  color: var(--primary);
+  background: linear-gradient(180deg, transparent 65%, var(--primary-light) 65%);
+}
+
+.highlight-accent {
+  background-color: var(--accent);
+  padding: 0 8px;
+  border: var(--border-thin);
+  box-shadow: 2px 2px 0px var(--black);
+}
+
+/* Neobrutalist Cards */
+.brutal-card {
+  background: var(--bg-white);
+  border: var(--border-thick);
+  box-shadow: var(--shadow-flat);
+  border-radius: var(--radius-md);
+  transition: var(--transition-normal);
+  padding: 30px;
+}
+
+.brutal-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: var(--shadow-flat-hover);
+}
+
+/* Neobrutalist Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 900;
+  border-radius: var(--radius-sm);
+  border: var(--border-thick);
+  cursor: pointer;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  box-shadow: var(--shadow-flat);
+  transition: var(--transition-fast);
+  gap: 8px;
+}
+
+.btn:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: var(--shadow-flat-hover);
+}
+
+.btn:active {
+  transform: translate(0px, 0px);
+  box-shadow: 3px 3px 0px var(--black);
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--text-dark);
+}
+
+.btn-accent:hover {
+  background-color: #f3be5d;
+}
+
+/* Section Header styling */
+.section-header {
+  max-width: 750px;
+  margin: 0 auto 60px;
+}
+
+.section-header .subtitle {
+  color: var(--primary);
+  text-transform: uppercase;
+  font-weight: 900;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  display: inline-block;
+  border: var(--border-thin);
+  padding: 4px 12px;
+  background-color: var(--white);
+  box-shadow: 3px 3px 0px var(--black);
+}
+
+.section-header .title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  color: var(--text-dark);
+  letter-spacing: -0.5px;
+}
+
+@media (max-width: 768px) {
+  .section-header .title {
+    font-size: 2.1rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}

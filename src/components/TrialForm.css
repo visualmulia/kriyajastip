@@ -1,0 +1,191 @@
+/* Trial Form Styles - Neobrutalism */
+
+.trial-section {
+  background-color: var(--bg-white);
+  border-bottom: var(--border-thick);
+}
+
+.trial-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.trial-info-card {
+  text-align: left;
+}
+
+.subtitle-form {
+  color: var(--primary);
+  text-transform: uppercase;
+  font-weight: 900;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  display: inline-block;
+  border: var(--border-thin);
+  padding: 4px 12px;
+  background-color: var(--white);
+  box-shadow: 3px 3px 0px var(--black);
+}
+
+.trial-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: var(--black);
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.trial-desc {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.trial-perks {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.perk {
+  display: flex;
+  gap: 16px;
+}
+
+.perk-icon {
+  font-size: 1.5rem;
+  width: 44px;
+  height: 44px;
+  background-color: var(--accent-neon);
+  border: var(--border-thin);
+  box-shadow: 2px 2px 0px var(--black);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.perk h4 {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: var(--black);
+  margin-bottom: 4px;
+}
+
+.perk p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Right Column Brutalist Form */
+.trial-form-container {
+  padding: 36px 30px;
+}
+
+.trial-form-container h3 {
+  font-size: 1.4rem;
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+
+.form-sub-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.brutal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row-kriya {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group-kriya {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.form-group-kriya label {
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--black);
+  letter-spacing: 0.5px;
+}
+
+.form-group-kriya input,
+.form-group-kriya select {
+  font-family: var(--font-body);
+  border: var(--border-thick);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-soft);
+  color: var(--black);
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  outline: none;
+  transition: var(--transition-fast);
+  width: 100%;
+}
+
+.form-group-kriya input:focus,
+.form-group-kriya select:focus {
+  background-color: var(--white);
+  border-color: var(--primary);
+}
+
+.subdomain-input-box {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.subdomain-input-box input {
+  padding-right: 120px;
+}
+
+.subdomain-suffix {
+  position: absolute;
+  right: 16px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--primary);
+  pointer-events: none;
+}
+
+.btn-submit-trial {
+  width: 100%;
+  padding: 16px;
+  margin-top: 10px;
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: 1rem;
+}
+
+@media (max-width: 992px) {
+  .trial-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .form-row-kriya {
+    grid-template-columns: 1fr;
+  }
+}
